@@ -2,7 +2,7 @@
 
 ## Eu sou Engenheiro de Software, focado em arquitetura no Front-End para Web.
 
-🔭  &nbsp; Atualmente estou trabalhando na [Secretaria de Agricultura e Abastecimento do Estado de São Paulo](https://agricultura.sp.gov.br/). <br />
+🔭  &nbsp; Trabalhei até pouco tempo na [Secretaria de Agricultura e Abastecimento do Estado de São Paulo](https://agricultura.sp.gov.br/). <br />
 👯  &nbsp; Eu gosto muito de aprender coisas novas para estar por dentro das novidades da programação. <br />
 📒  &nbsp; Formação prática e contínua em Engenharia de Software Front-End, realizada por meio de mentoria individual com um Engenheiro de Software Front-End Sênior com aulas regulares desde setembro de 2024. <br />
 🥅  &nbsp; Metas de 2026: Trabalhar numa empresa de tecnologia ou na área de tecnologia de uma grande empresa do setor privado. <br />
